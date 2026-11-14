@@ -1,0 +1,31 @@
+{
+  "id": "org.mass4.turian.pooling",
+  "version": "0.1.0",
+  "displayName": "Pooling",
+  "description": "Allocation-free object pools and node pools that reuse prefab instances such as bullets or list rows instead of instantiating and destroying them.",
+  "author": "MASS4",
+  "license": "MPL-2.0",
+  "engines": {
+    "turian": ">=4.1"
+  },
+  "categories": ["turian:gameplay"],
+  "keywords": ["pool", "pooling", "object pool", "node pool", "prefab", "allocation", "performance"],
+  "roles": {
+    "source": "Brick~/Source",
+    "tests": "Brick~/Tests",
+    "precast": "Brick~/Precast",
+    "bake": "Brick~/Bake"
+  },
+  "exclude": [
+    "Brick~/Tests",
+    ".github",
+    ".gitignore",
+    ".local",
+    ".script-*.py",
+    ".script-*.cs",
+    ".script-*.sh",
+    ".script-*.ps1",
+    ".editorconfig"
+  ],
+  "bake": "auto"
+}
