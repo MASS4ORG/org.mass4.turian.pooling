@@ -10,6 +10,11 @@
   },
   "categories": ["turian:gameplay"],
   "keywords": ["pool", "pooling", "object pool", "node pool", "prefab", "allocation", "performance"],
+  "presentation": {
+    "images": [
+      { "path": "cover.png", "caption": "Pooling: Allocation-free object and node pools" }
+    ]
+  },
   "roles": {
     "source": "Brick~/Source",
     "tests": "Brick~/Tests",
